@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="nl" data-lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta.title">Lumisnap NL – Photobooth & Phonebooth verhuur</title>
+  <meta name="description" content="Lumisnap NL verhuurt luxe photobooths en phonebooths voor bruiloften, feesten en evenementen in Nederland. Boek direct via DM of neem contact op." data-i18n="meta.description">
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Lumisnap NL – Photobooth & Phonebooth verhuur" data-i18n="meta.og_title">
+  <meta property="og:description" content="Luxe booths voor bruiloften & events. Licht, lach & herinnering. Boek via DM." data-i18n="meta.og_description">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lumisnapnl.example/">
+  <meta property="og:image" content="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Hoofdnavigatie">
+      <a href="#top" class="brand" aria-label="Lumisnap NL home">
+        <img src="assets/logo.svg" alt="Lumisnap NL" class="brand-mark" />
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn" data-setlang="nl" aria-pressed="true">NL</button>
+        <span>•</span>
+        <button class="lang-btn" data-setlang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="menu">
+        <li><a href="#diensten" data-i18n="nav.services">Diensten</a></li>
+        <li><a href="#pakketten" data-i18n="nav.pricing">Pakketten</a></li>
+        <li><a href="#galerij" data-i18n="nav.gallery">Galerij</a></li>
+        <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#contact" class="btn btn-sm btn-gold" data-i18n="nav.cta">Boek via DM</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="kicker">LUMISNAP NL</p>
+        <h1 data-i18n="hero.headline">Licht op jullie mooiste momenten</h1>
+        <p class="lead" data-i18n="hero.lead">Luxe <strong>photobooths</strong> & <strong>phonebooths</strong> voor bruiloften, feesten en evenementen. Warme beleving, blijvende herinneringen.</p>
+        <div class="cta-row">
+          <a href="#contact" class="btn btn-gold" data-i18n="hero.cta_primary">Boek via DM</a>
+          <a href="#diensten" class="btn btn-outline" data-i18n="hero.cta_secondary">Ontdek onze diensten</a>
+        </div>
+        <ul class="trust">
+          <li data-i18n="hero.bullet1">✔️ Onbeperkt foto’s</li>
+          <li data-i18n="hero.bullet2">✔️ Persoonlijke branding</li>
+          <li data-i18n="hero.bullet3">✔️ Begeleiding op locatie</li>
+        </ul>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <div class="photo-frame">
+          <img src="https://picsum.photos/900/600?random=11" alt="Sfeerimpressie photobooth" data-i18n-attr="alt:hero.photo_alt" />
+        </div>
+      </div>
+    </section>
+
+    <section id="diensten" class="section container">
+      <header class="section-head">
+        <h2 data-i18n="services.title">Diensten</h2>
+        <p data-i18n="services.subtitle">Stijlvolle belevingen die elke glimlach vastleggen.</p>
+      </header>
+      <div class="grid grid-3">
+        <article class="service">
+          <h3 data-i18n="services.photo.title">Photobooth</h3>
+          <p data-i18n="services.photo.desc">Hoge kwaliteit prints & digitale gallery. Aanpasbaar template, achtergrond en props.</p>
+          <ul class="bullets">
+            <li data-i18n="services.photo.li1">DSLR-kwaliteit</li>
+            <li data-i18n="services.photo.li2">Direct printen & QR-download</li>
+            <li data-i18n="services.photo.li3">Merk- & trouwstijl op maat</li>
+          </ul>
+        </article>
+        <article class="service">
+          <h3 data-i18n="services.phone.title">Phonebooth</h3>
+          <p data-i18n="services.phone.desc">Laat gasten <em>voice messages</em> achter als blijvende audio-herinnering. Uniek & persoonlijk.</p>
+          <ul class="bullets">
+            <li data-i18n="services.phone.li1">Heldere audio-opname</li>
+            <li data-i18n="services.phone.li2">Custom welkomstboodschap</li>
+            <li data-i18n="services.phone.li3">Digitale levering achteraf</li>
+          </ul>
+        </article>
+        <article class="service">
+          <h3 data-i18n="services.extras.title">Extra’s</h3>
+          <p data-i18n="services.extras.desc">Maak het compleet met backdrops, guestbook, social sharing, live gallery en meer.</p>
+          <ul class="bullets">
+            <li data-i18n="services.extras.li1">Professionele host(ess)</li>
+            <li data-i18n="services.extras.li2">Premium props & decor</li>
+            <li data-i18n="services.extras.li3">Uren uitbreiden mogelijk</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="pakketten" class="section section-alt container">
+      <header class="section-head">
+        <h2 data-i18n="pricing.title">Pakketten</h2>
+        <p data-i18n="pricing.subtitle">Transparant & flexibel. Kies wat past – uitbreiden kan altijd.</p>
+      </header>
+      <div class="pricing">
+        <article class="price-card">
+          <h3 data-i18n="pricing.essential.title">Essential</h3>
+          <p class="price">€ <span>399</span></p>
+          <ul>
+            <li data-i18n="pricing.essential.li1">2 uur photobooth</li>
+            <li data-i18n="pricing.essential.li2">Onbeperkt printen</li>
+            <li data-i18n="pricing.essential.li3">Digitale gallery</li>
+            <li data-i18n="pricing.essential.li4">Basic props</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" data-i18n="pricing.cta_availability">Vraag beschikbaarheid</a>
+        </article>
+        <article class="price-card featured">
+          <div class="badge" data-i18n="pricing.popular">Populair</div>
+          <h3 data-i18n="pricing.deluxe.title">Deluxe</h3>
+          <p class="price">€ <span>599</span></p>
+          <ul>
+            <li data-i18n="pricing.deluxe.li1">3 uur photobooth</li>
+            <li data-i18n="pricing.deluxe.li2">Custom design template</li>
+            <li data-i18n="pricing.deluxe.li3">Host(ess) inbegrepen</li>
+            <li data-i18n="pricing.deluxe.li4">Online gallery + QR</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold" data-i18n="pricing.cta_deluxe">Boek Deluxe</a>
+        </article>
+        <article class="price-card">
+          <h3 data-i18n="pricing.signature.title">Signature</h3>
+          <p class="price">€ <span>899</span></p>
+          <ul>
+            <li data-i18n="pricing.signature.li1">4 uur photobooth + phonebooth</li>
+            <li data-i18n="pricing.signature.li2">Premium props & backdrop</li>
+            <li data-i18n="pricing.signature.li3">Guestbook set</li>
+            <li data-i18n="pricing.signature.li4">Merk- & trouwstijl op maat</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline" data-i18n="pricing.cta_build">Stel samen</a>
+        </article>
+      </div>
+      <p class="price-note" data-i18n="pricing.note">Prijzen zijn indicatief. Reiskosten en maatwerk op aanvraag.</p>
+    </section>
+
+    <section id="galerij" class="section container">
+      <header class="section-head">
+        <h2 data-i18n="gallery.title">Galerij</h2>
+        <p data-i18n="gallery.subtitle">Een sfeerimpressie van onze booths in actie.</p>
+      </header>
+      <div class="masonry">
+        <figure class="tile a"><img src="https://picsum.photos/800/600?random=21" alt="Photobooth bruiloft"/></figure>
+        <figure class="tile b"><img src="https://picsum.photos/800/600?random=22" alt="Phonebooth op event"/></figure>
+        <figure class="tile c"><img src="https://picsum.photos/800/600?random=23" alt="Groepsfoto met props"/></figure>
+        <figure class="tile d"><img src="https://picsum.photos/800/600?random=24" alt="Detail van print strips"/></figure>
+        <figure class="tile e"><img src="https://picsum.photos/800/600?random=25" alt="Backdrops en decor"/></figure>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-alt container">
+      <header class="section-head">
+        <h2 data-i18n="reviews.title">Reviews</h2>
+        <p data-i18n="reviews.subtitle">Wat klanten zeggen over Lumisnap NL.</p>
+      </header>
+      <div class="reviews">
+        <blockquote>
+          <span data-i18n="reviews.q1">“Fantastische toevoeging aan onze bruiloft! Iedereen stond in de rij.”</span>
+          <cite>— <span data-i18n="reviews.c1">Sophie & Amir</span></cite>
+        </blockquote>
+        <blockquote>
+          <span data-i18n="reviews.q2">“Professioneel, vriendelijk en de foto’s waren top. Zeker een aanrader!”</span>
+          <cite>— <span data-i18n="reviews.c2">Eventbureau Noord</span></cite>
+        </blockquote>
+        <blockquote>
+          <span data-i18n="reviews.q3">“De phonebooth-berichten waren zó dierbaar. Kippenvel!”</span>
+          <cite>— <span data-i18n="reviews.c3">Lotte & Brian</span></cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="faq" class="section container">
+      <header class="section-head">
+        <h2 data-i18n="faq.title">FAQ</h2>
+        <p data-i18n="faq.subtitle">Veelgestelde vragen.</p>
+      </header>
+      <details>
+        <summary data-i18n="faq.q1">Hoe werkt de boeking?</summary>
+        <p data-i18n="faq.a1">Stuur ons een DM met datum, locatie en gewenste duur. We checken beschikbaarheid en sturen een vrijblijvende offerte.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q2">Kunnen we ons eigen design gebruiken?</summary>
+        <p data-i18n="faq.a2">Ja! We ontwerpen een template in jullie trouw- of merkstijl. Lever eventueel logo’s/kleuren aan.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q3">Hoelang van tevoren boeken?</summary>
+        <p data-i18n="faq.a3">Populaire data raken snel vol. Boek bij voorkeur 6–12 weken vooruit.</p>
+      </details>
+    </section>
+
+    <section id="contact" class="section contact container">
+      <header class="section-head">
+        <h2 data-i18n="contact.title">Contact & Boekingen</h2>
+        <p data-i18n="contact.subtitle">🚀 Snelste reactie via <strong>DM</strong>. Geen social? Gebruik e-mail of WhatsApp hieronder.</p>
+      </header>
+      <div class="contact-cards">
+        <a class="contact-card" href="https://instagram.com/LumiSnapNL" target="_blank" rel="noopener" aria-label="Instagram DM">
+          <span class="icon">📩</span>
+          <div>
+            <h3 data-i18n="contact.dm.title">DM via Instagram</h3>
+            <p>@LumiSnapNL</p>
+          </div>
+        </a>
+        <a class="contact-card" href="mailto:info@lumisnap.nl" aria-label="E-mail Lumisnap NL">
+          <span class="icon">✉️</span>
+          <div>
+            <h3 data-i18n="contact.mail.title">E-mail</h3>
+            <p>info@lumisnap.nl</p>
+          </div>
+        </a>
+        <a class="contact-card" href="#" target="_blank" rel="noopener" aria-label="WhatsApp (later toevoegen)">
+          <span class="icon">📱</span>
+          <div>
+            <h3>WhatsApp</h3>
+            <p>(later toevoegen)</p>
+          </div>
+        </a>
+      </div>
+      <form class="contact-form" action="mailto:info@lumisnap.nl" method="post" enctype="text/plain">
+        <label><span data-i18n="contact.form.name">Naam</span><input type="text" name="naam" required></label>
+        <label><span data-i18n="contact.form.email">E-mail</span><input type="email" name="email" required></label>
+        <label><span data-i18n="contact.form.message">Datum & locatie</span><textarea name="bericht" rows="4" placeholder="Vertel ons over je event: datum, locatie, uren..." data-i18n-attr="placeholder:contact.form.placeholder"></textarea></label>
+        <button type="submit" class="btn btn-gold" data-i18n="contact.form.cta">Vraag beschikbaarheid</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Lumisnap NL" />
+      </div>
+      <p>© <span id="year"></span> Lumisnap NL · <span data-i18n="footer.rights">Alle rechten voorbehouden</span></p>
+      <nav class="footer-nav">
+        <a href="#diensten" data-i18n="nav.services">Diensten</a>
+        <a href="#pakketten" data-i18n="nav.pricing">Pakketten</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Terug naar boven" data-i18n-attr="aria-label:ui.to_top">↑</button>
+
+  <script src="script.js"></script>
+  <script src="translations.js"></script>
+</body>
+</html>
